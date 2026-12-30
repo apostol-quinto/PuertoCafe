@@ -1,0 +1,1743 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Puerto Café | Restaurante Español & Café de Especialidad en Barrancabermeja</title>
+  
+  <!-- SEO & Metadatos Locales -->
+  <meta name="description" content="Puerto Café en Barrancabermeja. Auténtica gastronomía española, desayunos artesanales, paellas tradicionales, tapas ibéricas, postres caseros y café de especialidad. ¡Haz tu reserva al 3242598764!">
+  <meta name="keywords" content="Puerto Café, Barrancabermeja, comida española Barrancabermeja, paella Barrancabermeja, desayunos, tapas, café de especialidad Santander, restaurante español">
+  <meta name="theme-color" content="#B84A28">
+
+  <!-- Open Graph / Redes Sociales -->
+  <meta property="og:title" content="Puerto Café | Sabor Español & Café de Especialidad en Barrancabermeja">
+  <meta property="og:description" content="Descubre la auténtica tradición culinaria española en Barrancabermeja: 10 desayunos, 15 almuerzos y 8 postres artesanales.">
+  <meta property="og:type" content="restaurant.restaurant">
+
+  <!-- Favicon con SVG temático -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥘</text></svg>">
+
+  <!-- Tipografías de Google Fonts: Playfair Display y Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Iconos Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Estilos Principales -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Datos Estructurados JSON-LD para Restaurante en Barrancabermeja -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Puerto Café",
+    "image": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1200&q=80",
+    "servesCuisine": "Española, Mediterránea, Café de especialidad",
+    "priceRange": "$$",
+    "hasMap": "https://maps.app.goo.gl/dtyXmFn7TxKbxXW68",
+    "telephone": "+57 324 259 8764",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Barrancabermeja",
+      "addressRegion": "Santander",
+      "addressCountry": "CO"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "07:30",
+        "closes": "22:30"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Sunday"],
+        "opens": "08:00",
+        "closes": "20:00"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ==============================================
+       BARRA DE NAVEGACIÓN SUPERIOR (STICKY)
+       ============================================== -->
+  <header class="header" id="navbar">
+    <div class="container header-container">
+      <!-- Logotipo de la Marca -->
+      <a href="#hero" class="brand-logo" aria-label="Puerto Café Inicio">
+        <div class="logo-emblem">
+          <i class="fa-solid fa-mug-hot"></i>
+        </div>
+        <div class="logo-text">
+          <span class="logo-title">Puerto Café</span>
+          <span class="logo-tagline">Barrancabermeja &bull; Sabor Español</span>
+        </div>
+      </a>
+
+      <!-- Navegación para Escritorio y Menú Desplegable Móvil -->
+      <nav class="nav-menu" id="navMenu" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="#hero" class="nav-link active">Inicio</a></li>
+          <li class="nav-item"><a href="#nosotros" class="nav-link">Nosotros</a></li>
+          <li class="nav-item"><a href="#menu" class="nav-link">Carta Completa</a></li>
+          <li class="nav-item"><a href="#experiencia" class="nav-link">Experiencia</a></li>
+          <li class="nav-item"><a href="#reserva" class="nav-link">Reservas</a></li>
+          <li class="nav-item"><a href="#contacto" class="nav-link">Ubicación</a></li>
+        </ul>
+
+        <!-- Botón de acción rápida en móvil y escritorio -->
+        <div class="nav-cta-wrapper">
+          <a href="https://wa.me/573242598764?text=Hola%20Puerto%20Caf%C3%A9%20Barrancabermeja,%20quisiera%20reservar%20una%20mesa" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm nav-cta">
+            <i class="fa-brands fa-whatsapp"></i> Reservar Mesa
+          </a>
+        </div>
+      </nav>
+
+      <!-- Botón Hamburguesa para Móviles -->
+      <button class="hamburger-btn" id="hamburgerBtn" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="navMenu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Overlay de fondo para el menú móvil -->
+  <div class="mobile-nav-overlay" id="navOverlay"></div>
+
+  <main>
+    <!-- ==============================================
+         SECCIÓN HERO / PORTADA
+         ============================================== -->
+    <section class="hero-section" id="hero">
+      <div class="hero-bg-overlay"></div>
+      <div class="container hero-container">
+        <div class="hero-content reveal-fade">
+          <span class="hero-pill">
+            <i class="fa-solid fa-location-dot"></i> Barrancabermeja, Santander &bull; Tradición Ibérica
+          </span>
+          <h1 class="hero-title">
+            El Sabor de España <br>
+            <span class="highlight-text">en el Corazón del Puerto</span>
+          </h1>
+          <p class="hero-subtitle">
+            Bienvenidos a <strong>Puerto Café</strong> en Barrancabermeja. Disfruta de una carta única con 10 desayunos gourmet, 15 almuerzos y paellas tradicionales, 8 postres caseros y el más fino café de especialidad.
+          </p>
+
+          <!-- Acciones principales -->
+          <div class="hero-actions">
+            <a href="#menu" class="btn btn-primary btn-lg">
+              <i class="fa-solid fa-utensils"></i> Explorar Nuestra Carta
+            </a>
+            <a href="https://wa.me/573242598764?text=Hola%20Puerto%20Caf%C3%A9%20Barrancabermeja,%20quisiera%20hacer%20una%20reserva" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg">
+              <i class="fa-brands fa-whatsapp"></i> WhatsApp 324 259 8764
+            </a>
+          </div>
+
+          <!-- Puntos destacados de confianza -->
+          <div class="hero-features">
+            <div class="feature-item">
+              <div class="feature-icon"><i class="fa-solid fa-sun"></i></div>
+              <div>
+                <strong>10 Desayunos</strong>
+                <p>Tostadas ibéricas & café</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon"><i class="fa-solid fa-fire-burner"></i></div>
+              <div>
+                <strong>15 Almuerzos</strong>
+                <p>Paellas & tapeo tradicional</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon"><i class="fa-solid fa-cake-candles"></i></div>
+              <div>
+                <strong>8 Postres & Café</strong>
+                <p>Churros, tarta vasca & más</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Indicador decorativo de scroll -->
+      <a href="#nosotros" class="scroll-indicator" aria-label="Desplazarse a la siguiente sección">
+        <span class="scroll-text">Conócenos</span>
+        <i class="fa-solid fa-chevron-down"></i>
+      </a>
+    </section>
+
+
+    <!-- ==============================================
+         SECCIÓN SOBRE NOSOTROS
+         ============================================== -->
+    <section class="section about-section" id="nosotros">
+      <div class="container">
+        <div class="about-grid">
+          
+          <!-- Galería visual / Mosaico -->
+          <div class="about-media reveal-left">
+            <div class="media-card card-primary">
+              <img 
+                src="https://images.unsplash.com/photo-1534080564583-6be75777b70a?auto=format&fit=crop&w=800&q=80" 
+                alt="Elaboración tradicional de paella valenciana en Puerto Café Barrancabermeja"
+                loading="lazy"
+                width="800"
+                height="600"
+              >
+            </div>
+            <div class="media-card card-secondary">
+              <img 
+                src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=700&q=80" 
+                alt="Café de especialidad en Puerto Café Barrancabermeja"
+                loading="lazy"
+                width="700"
+                height="500"
+              >
+              <div class="experience-badge">
+                <span class="badge-number">100%</span>
+                <span class="badge-text">Pasión & Calidad</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Narrativa de la marca -->
+          <div class="about-content reveal-right">
+            <span class="section-tag">Nuestra Historia</span>
+            <h2 class="section-title">El Encanto Español en Barrancabermeja</h2>
+            <p class="lead-text">
+              <strong>Puerto Café</strong> nace a orillas del Magdalena con la misión de brindar un oasis gastronómico donde el calor de Barrancabermeja se funde con la rica herencia culinaria de España.
+            </p>
+            <p class="description-text">
+              Desde las primeras horas de la mañana, servimos desayunos artesanales con pan crujiente de masa madre, jamón serrano y café de origen colombiano seleccionado. Al mediodía, el aroma a azafrán, mariscos y romero anuncia nuestras paellas a fuego lento preparadas al momento.
+            </p>
+            <p class="description-text">
+              Y al caer la tarde, la sobremesa se viste de fiesta con sangría mediterránea, tapas selectas y 8 postres caseros emblemáticos como nuestra tarta de queso vasca y los churros con chocolate puro.
+            </p>
+
+            <!-- Sellos de valor -->
+            <div class="values-list">
+              <div class="value-box">
+                <div class="value-icon"><i class="fa-solid fa-mug-hot"></i></div>
+                <div class="value-info">
+                  <h4>Desayunos & Café de Origen</h4>
+                  <p>Espresso, Chemex y tostadas ibéricas desde las 7:30 AM.</p>
+                </div>
+              </div>
+              <div class="value-box">
+                <div class="value-icon"><i class="fa-solid fa-utensils"></i></div>
+                <div class="value-info">
+                  <h4>Almuerzos & Paellas Reales</h4>
+                  <p>Socarrat crujiente, mariscos frescos y cortes ibéricos de primera.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="about-signature">
+              <div class="chef-quote">
+                <em>"En Barrancabermeja, la mesa se comparte como en las mejores tabernas de España."</em>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==============================================
+         SECCIÓN CARTA GASTRONÓMICA INTERACTIVA
+         10 Desayunos + 15 Almuerzos + 8 Postres + Bebidas
+         ============================================== -->
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        
+        <!-- Encabezado de la sección -->
+        <div class="section-header text-center reveal-fade">
+          <span class="section-tag">Nuestra Carta Completa</span>
+          <h2 class="section-title">Sabores que Enamoran en Cada Momento</h2>
+          <p class="section-subtitle">
+            Explora nuestras opciones artesanales: <strong>10 Desayunos</strong> para empezar con energía, <strong>15 Almuerzos</strong> llenos de tradición ibérica y <strong>8 Postres</strong> irresistibles.
+          </p>
+
+          <!-- Filtros de Categoría -->
+          <div class="menu-filters" role="tablist" aria-label="Categorías de la Carta">
+            <button class="filter-btn active" data-category="todos" role="tab" aria-selected="true">
+              <i class="fa-solid fa-border-all"></i> Toda la Carta
+            </button>
+            <button class="filter-btn" data-category="desayunos" role="tab" aria-selected="false">
+              <i class="fa-solid fa-mug-saucer"></i> Desayunos (10)
+            </button>
+            <button class="filter-btn" data-category="almuerzos" role="tab" aria-selected="false">
+              <i class="fa-solid fa-fire-burner"></i> Almuerzos & Paellas (15)
+            </button>
+            <button class="filter-btn" data-category="postres" role="tab" aria-selected="false">
+              <i class="fa-solid fa-ice-cream"></i> Postres (8)
+            </button>
+            <button class="filter-btn" data-category="bebidas" role="tab" aria-selected="false">
+              <i class="fa-solid fa-wine-glass"></i> Bebidas & Cafés
+            </button>
+          </div>
+        </div>
+
+        <!-- Cuadrícula interactiva de Platos -->
+        <div class="menu-grid" id="menuGrid">
+
+          <!-- ==============================================
+               DESAYUNOS (10 PLATOS)
+               ============================================== -->
+
+          <!-- Desayuno 1 -->
+          <article class="menu-card" data-category="desayunos">
+            <div class="card-image-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=700&q=80" 
+                alt="Tostada de Jamón Ibérico con Tomate Rallado"
+                loading="lazy"
+              >
+              <span class="card-badge badge-signature">Clásico Español</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header-row">
+                <h3 class="card-title">Tostada Ibérica Pan Tumaca</h3>
+                <span class="card-price">$18.500</span>
+              </div>
+              <p class="card-description">
+                Pan de masa madre crujiente untado con tomate fresco madurado, aceite de oliva virgen extra de Jaén y finas lonchas de jamón ibérico curado.
+              </p>
+              <div class="card-footer-row">
+                <span class="card-meta"><i class="fa-solid fa-bread-slice"></i> Masa madre</span>
+                <button class="btn-card-order" onclick="hacerPedidoRapido('Tostada Ibérica Pan Tumaca')">
+                  Pedir <i class="fa-brands fa-whatsapp"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Desayuno 2 -->
+          <article class="menu-card" data-category="desayunos">
+            <div class="card-image-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1582169296194-e4d644c48063?auto=format&fit=crop&w=700&q=80" 
+                alt="Huevos Rotos con Jamón Serrano y Papas Pochadas"
+                loading="lazy"
+              >
+              <span class="card-badge badge-gold">Favorito de la Mañana</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header-row">
+                <h3 class="card-title">Huevos Rotos con Jamón Serrano</h3>
+                <span class="card-price">$22.000</span>
+              </div>
+              <p class="card-description">
+                Cama de patatas pochadas en oliva y doradas al punto, coronadas con dos huevos de campo con yema tierna rota en mesa y virutas de jamón curado.
+              </p>
+              <div class="card-footer-row">
+                <span class="card-meta"><i class="fa-solid fa-egg"></i> Huevos de campo</span>
+                <button class="btn-card-order" onclick="hacerPedidoRapido('Huevos Rotos con Jamón Serrano')">
+                  Pedir <i class="fa-brands fa-whatsapp"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Desayuno 3 -->
+          <article class="menu-card" data-category="desayunos">
+            <div class="card-image-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=700&q=80" 
+                alt="Tortilla Española Individual con Cebolla Caramelizada"
+                loading="lazy"
+              >
+              <span class="card-badge">Tradición Madrileña</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header-row">
+                <h3 class="card-title">Tortilla Española Melosa Individual</h3>
+                <span class="card-price">$16.000</span>
+              </div>
+              <p class="card-description">
+                Preparada al momento con patatas tiernas, cebolla confitada a fuego lento y centro cremoso. Servida con pan rústico recién horneado.
+              </p>
+              <div class="card-footer-row">
+                <span class="card-meta"><i class="fa-solid fa-heart"></i> Centro jugoso</span>
+                <button class="btn-card-order" onclick="hacerPedidoRapido('Tortilla Española Melosa Individual')">
+                  Pedir <i class="fa-brands fa-whatsapp"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Desayuno 4 -->
+          <article class="menu-card" data-category="desayunos">
+            <div class="card-image-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1541519227354-08fa5d50c44d?auto=format&fit=crop&w=700&q=80" 
+                alt="Tostada de Aguacate con Queso Manchego y Frutos Secos"
+                loading="lazy"
+              >
+              <span class="card-badge">Saludable & Gourmet</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header-row">
+                <h3 class="card-title">Tostada de Aguacate & Manchego</h3>
+                <span class="card-price">$19.000</span>
+              </div>
+              <p class="card-description">
+                Abundante aguacate hass laminado sobre pan multigrano tostado, lajas de auténtico queso manchego curado, semillas tostadas y miel de romero.
+              </p>
+              <div class="card-footer-row">
+                <span class="card-meta"><i class="fa-solid fa-leaf"></i> Vegetariano</span>
+                <button class="btn-card-order" onclick="hacerPedidoRapido('Tostada de Aguacate y Manchego')">
+                  Pedir <i class="fa-brands fa-whatsapp"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Desayuno 5 -->
+          <article class="menu-card" data-category="desayunos">
+            <div class="card-image-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&fit=crop&w=700&q=80" 
+                alt="Desayuno Andaluz Tradicional con Mollete y Café"
+                loading="lazy"
+              >
+              <span class="card-badge">Típico del Sur</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header-row">
+                <h3 class="card-title">Desayuno Andaluz Completo</h3>
+                <span class="card-price">$21.500</span>
+              </div>
+              <p class="card-description">
+                Mollete artesanal caliente con AOVE virgen extra, pulpa de tomate, queso semicurado, porción de fruta fresca y taza de café de especialidad.
+              </p>
+              <div class="card-footer-row">
+                <span class="card-meta"><i class="fa-solid fa-coffee"></i> Incluye Café</span>
+                <button class="btn-card-order" onclick="hacerPedidoRapido('Desayuno Andaluz Completo')">
+                  Pedir <i class="fa-brands fa-whatsapp"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Desayuno 6 -->
+          <article class="menu-card" data-category="desayunos">
+            <div class="card-image-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1608039829572-78524f79c4c7?auto=format&fit=crop&w=700&q=80" 
+                alt="Huevos Benedictinos al Pimentón de la Vera"
+                loading="lazy"
+              >
+              <span class="card-badge">Especialidad Brunch</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header-row">
+                <h3 class="card-title">Benedictinos al Pimentón Ibérico</h3>
+                <span class="card-price">$24.000</span>
+              </div>
+              <p class="card-description">
+                Dos huevos pochados sobre pan brioche de mantequilla, lomo embuchado artesanal y salsa holandesa sedosa infusionada con pimentón dulce de la Vera.
+              </p>
+              <div class="card-footer-row">
+                <span class="card-meta"><i class="fa-solid fa-star"></i> Salsa holandesa casera</span>
+                <button class="btn-card-order" onclick="hacerPedidoRapido('Benedictinos al Pimentón Ibérico')">
+                  Pedir <i class="fa-brands fa-whatsapp"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Desayuno 7 -->
+          <article class="menu-card" data-category="desayunos">
+            <div class="card-image-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=700&q=80" 
+                alt="Sandwich Bikini Gourmet con Jamón y Queso Tetilla"
+                loading="lazy"
+              >
+              <span class="card-badge">Clásico Barcelonés</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header-row">
+                <h3 class="card-title">Sandwich Bikini Gourmet</h3>
+                <span class="card-price">$17.500</span>
+              </div>
+              <p class="card-description">
+                El legendario emparedado de Barcelona: finas rebanadas de pan de molde artesanal dorado en mantequilla, jamón serrano y queso suave gallego fundente.
+              </p>
+              <div class="card-footer-row">
+                <span class="card-meta"><i class="fa-solid fa-cheese"></i> Queso fundido</span>
+                <button class="btn-card-order" onclick="hacerPedidoRapido('Sandwich Bikini Gourmet')">
+                  Pedir <i class="fa-brands fa-whatsapp"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Desayuno 8 -->
+          <article class="menu-card" data-category="desayunos">
+            <div class="card-image-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1510693206972-df098062cb71?auto=format&fit=crop&w=700&q=80" 
+                alt="Tostada Gallega con Salmón Ahumado y Queso Crema"
+                loading="lazy"
+              >
+              <span class="card-badge">Del Norte Ibérico</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header-row">
+                <h3 class="card-title">Tostada de Salmón Ahumado</h3>
+                <span class="card-price">$25.000</span>
+              </div>
+              <p class="card-description">
+                Hogaza de centeno tostada untada con queso crema a las finas hierbas, lonchas de salmón noruego ahumado, alcaparras baby y eneldo fresco.
+              </p>
+              <div class="card-footer-row">
+                <span class="card-meta"><i class="fa-solid fa-fish"></i> Salmón selecto</span>
+                <button class="btn-card-order" onclick="hacerPedidoRapido('Tostada de Salmón Ahumado')">
+                  Pedir <i class="fa-brands fa-whatsapp"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Desayuno 9 -->
+          <article class="menu-card" data-category="desayunos">
+            <div class="card-image-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?auto=format&fit=crop&w=700&q=80" 
+                alt="Pancakes con Miel de Azahar y Frutos Rojos"
+                loading="lazy"
+              >
+              <span class="card-badge badge-gold">Toque Dulce</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header-row">
+                <h3 class="card-title">Pancakes Esponjosos de Azahar</h3>
+                <span class="card-price">$18.000</span>
+              </div>
+              <p class="card-description">
+                Torre de 3 panqueques soufflé perfumados con agua de azahar, compota tibia de frutos rojos del bosque, mantequilla batida y miel de caña orgánica.
+              </p>
+              <div class="card-footer-row">
+                <span class="card-meta"><i class="fa-solid fa-sparkles"></i> Esponjoso & dulce</span>
+                <button class="btn-card-order" onclick="hacerPedidoRapido('Pancakes Esponjosos de Azahar')">
+                  Pedir <i class="fa-brands fa-whatsapp"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Desayuno 10 -->
+          <article class="menu-card" data-category="desayunos">
+            <div class="card-image-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=700&q=80" 
+                alt="Bowl de Yogur Griego Artesanal, Granola Casera y Frutas"
+                loading="lazy"
+              >
+              <span class="card-badge">Fresco & Ligero</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header-row">
+                <h3 class="card-title">Bowl Mediterráneo de Yogur & Frutas</h3>
+                <span class="card-price">$16.500</span>
+              </div>
+              <p class="card-description">
+                Cremoso yogur griego natural, granola horneada en casa con almendras y semillas, frutas frescas de temporada, semillas de chía y miel pura de abejas.
+              </p>
+              <div class="card-footer-row">
+                <span class="card-meta"><i class="fa-solid fa-apple-whole"></i> Alto en proteína</span>
+                <button class="btn-card-order" onclick="hacerPedidoRapido('Bowl Mediterráneo de Yogur y Frutas')">
+                  Pedir <i class="fa-brands fa-whatsapp"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+
+          <!-- ==============================================
+               ALMUERZOS Y PLATOS FUERTES (15 PLATOS)
+               ============================================== -->
+
+          <!-- Almuerzo 1 -->
+          <article class="menu-card" data-category="almuerzos">
+            <div class="card-image-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1534080564583-6be75777b70a?auto=format&fit=crop&w=700&q=80" 
+                alt="Paella Valenciana Tradicional a leña con azafrán"
+                loading="lazy"
+              >
+              <span class="card-badge badge-signature">Plato Estrella</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header-row">
+                <h3 class="card-title">Paella Valenciana Tradicional</h3>
+                <span class="card-price">$54.000</span>
+              </div>
+              <p class="card-description">
+                El ícono de España: arroz bomba con Denominación de Origen, pollo de campo, conejo tierno, bajoqueta, garrofó, azafrán en hebra y socarrat crocante.
+              </p>
+              <div class="card-footer-row">
+                <span class="card-meta"><i class="fa-solid fa-fire"></i> Para 1 a 2 personas</span>
+                <button class="btn-card-order" onclick="hacerPedidoRapido('Paella Valenciana Tradicional')">
+                  Pedir <i class="fa-brands fa-whatsapp"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Almuerzo 2 -->
+          <article class="menu-card" data-category="almuerzos">
+            <div class="card-image-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1515443961218-a51367888e4b?auto=format&fit=crop&w=700&q=80" 
+                alt="Paella Marinera con mariscos frescos del puerto"
+                loading="lazy"
+              >
+              <span class="card-badge badge-signature">Recomendación del Chef</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header-row">
+                <h3 class="card-title">Paella Marinera del Puerto</h3>
+                <span class="card-price">$59.000</span>
+              </div>
+              <p class="card-description">
+                Cocinada en potente fumet concentrado de pescados de roca: langostinos tigre, calamares salteados, mejillones del Cantábrico y almejas al vino blanco.
+              </p>
+              <div class="card-footer-row">
+                <span class="card-meta"><i class="fa-solid fa-water"></i> Mariscos seleccionados</span>
+                <button class="btn-card-order" onclick="hacerPedidoRapido('Paella Marinera del Puerto')">
+                  Pedir <i class="fa-brands fa-whatsapp"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Almuerzo 3 -->
+          <article class="menu-card" data-category="almuerzos">
+            <div class="card-image-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=700&q=80" 
+                alt="Arroz Negro con Sepia, Chipirones y Alioli"
+                loading="lazy"
+              >
+              <span class="card-badge">Sabor Mediterráneo</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header-row">
+                <h3 class="card-title">Arroz Negro con Chipirones</h3>
+                <span class="card-price">$52.000</span>
+              </div>
+              <p class="card-description">
+                Arroz meloso cocinado con tinta natural de sepia, calamar fresco y chipirones a la plancha, servido con generosa capa de alioli artesanal suave.
+              </p>
+              <div class="card-footer-row">
+                <span class="card-meta"><i class="fa-solid fa-circle"></i> Tinta de sepia & alioli</span>
+                <button class="btn-card-order" onclick="hacerPedidoRapido('Arroz Negro con Chipirones')">
+                  Pedir <i class="fa-brands fa-whatsapp"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Almuerzo 4 -->
+          <article class="menu-card" data-category="almuerzos">
+            <div class="card-image-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=700&q=80" 
+                alt="Fideuá Tradicional de Gandía con Mariscos y Alioli"
+                loading="lazy"
+              >
+              <span class="card-badge">Especialidad de Gandía</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header-row">
+                <h3 class="card-title">Fideuá de Gandía con Alioli</h3>
+                <span class="card-price">$54.000</span>
+              </div>
+              <p class="card-description">
+                Fideos finos tostados en paellera, cocinados en intenso caldo de marisco con gambas peladas, sepia y calamares, terminados con puntas crujientes al horno.
+              </p>
+              <div class="card-footer-row">
+                <span class="card-meta"><i class="fa-solid fa-utensils"></i> Fideo cabello dorado</span>
+                <button class="btn-card-order" onclick="hacerPedidoRapido('Fideuá de Gandía con Alioli')">
+                  Pedir <i class="fa-brands fa-whatsapp"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Almuerzo 5 -->
+          <article class="menu-card" data-category="almuerzos">
+            <div class="card-image-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80" 
+                alt="Pulpo a la Gallega con cachelos y pimentón de la Vera"
+                loading="lazy"
+              >
+              <span class="card-badge badge-signature">Clásico de Galicia</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header-row">
+                <h3 class="card-title">Pulpo a la Gallega con Cachelos</h3>
+                <span class="card-price">$46.000</span>
+              </div>
+              <p class="card-description">
+                Pulpo tierno en su punto exacto sobre lecho de patatas pochadas (cachelos), espolvoreado con pimentón dulce y picante de la Vera, flor de sal y AOVE.
+              </p>
+              <div class="card-footer-row">
+                <span class="card-meta"><i class="fa-solid fa-gem"></i> Pulpo entero tierno</span>
+                <button class="btn-card-order" onclick="hacerPedidoRapido('Pulpo a la Gallega con Cachelos')">
+                  Pedir <i class="fa-brands fa-whatsapp"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Almuerzo 6 -->
+          <article class="menu-card" data-category="almuerzos">
+            <div class="card-image-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=700&q=80" 
+                alt="Solomillo Ibérico al Vino Dulce Pedro Ximénez"
+                loading="lazy"
+              >
+              <span class="card-badge badge-gold">Corte de Autor</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header-row">
+                <h3 class="card-title">Solomillo al Pedro Ximénez</h3>
+                <span class="card-price">$48.000</span>
+              </div>
+              <p class="card-description">
+                Medallones jugosos de lomo fino sellados a la plancha, bañados en una suave reducción dulce de vino de Jerez Pedro Ximénez y patatas panaderas.
+              </p>
+              <div class="card-footer-row">
+                <span class="card-meta"><i class="fa-solid fa-wine-bottle"></i> Reducción de Jerez</span>
+                <button class="btn-card-order" onclick="hacerPedidoRapido('Solomillo al Pedro Ximénez')">
+                  Pedir <i class="fa-brands fa-whatsapp"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Almuerzo 7 -->
+          <article class="menu-card" data-category="almuerzos">
+            <div class="card-image-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=700&q=80" 
+                alt="Patatas Bravas Puerto con doble salsa casera"
+                loading="lazy"
+              >
+              <span class="card-badge">Tapa Imprescindible</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header-row">
+                <h3 class="card-title">Patatas Bravas Puerto Café</h3>
+                <span class="card-price">$19.500</span>
+              </div>
+              <p class="card-description">
+                Papas en dados crocantes por fuera y tiernas por dentro, servidas con salsa brava casera de tomates asados y pimentón picantito, más alioli de ajo confitado.
+              </p>
+              <div class="card-footer-row">
+                <span class="card-meta"><i class="fa-solid fa-pepper-hot"></i> Picante suave</span>
+                <button class="btn-card-order" onclick="hacerPedidoRapido('Patatas Bravas Puerto Café')">
+                  Pedir <i class="fa-brands fa-whatsapp"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Almuerzo 8 -->
+          <article class="menu-card" data-category="almuerzos">
+            <div class="card-image-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1541544741938-0af808871cc0?auto=format&fit=crop&w=700&q=80" 
+                alt="Croquetas Cremosas de Jamón Ibérico de Bellota"
+                loading="lazy"
+              >
+              <span class="card-badge">Receta de la Abuela</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header-row">
+                <h3 class="card-title">Croquetas de Jamón Ibérico (6 und)</h3>
+                <span class="card-price">$26.000</span>
+              </div>
+              <p class="card-description">
+                Ración de 6 croquetas con bechamel extra sedosa infusionada durante horas con huesos de jamón ibérico, rebozado fino crujiente y fritura dorada en oliva.
+              </p>
+              <div class="card-footer-row">
+                <span class="card-meta"><i class="fa-solid fa-plate-wheat"></i> 6 unidades</span>
+                <button class="btn-card-order" onclick="hacerPedidoRapido('Croquetas de Jamón Ibérico')">
+                  Pedir <i class="fa-brands fa-whatsapp"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Almuerzo 9 -->
+          <article class="menu-card" data-category="almuerzos">
+            <div class="card-image-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1559742811-822873691df8?auto=format&fit=crop&w=700&q=80" 
+                alt="Gambas al Ajillo en cazuela de barro hirviente"
+                loading="lazy"
+              >
+              <span class="card-badge">Tapa Clásica</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header-row">
+                <h3 class="card-title">Gambas al Ajillo en Cazuela</h3>
+                <span class="card-price">$38.000</span>
+              </div>
+              <p class="card-description">
+                Langostinos frescos salteados en cazuela de barro burbujeante con abundante aceite de oliva virgen extra, ajo laminado dorado, guindilla y perejil picado.
+              </p>
+              <div class="card-footer-row">
+                <span class="card-meta"><i class="fa-solid fa-fire"></i> Servidas hirviendo</span>
+                <button class="btn-card-order" onclick="hacerPedidoRapido('Gambas al Ajillo en Cazuela')">
+                  Pedir <i class="fa-brands fa-whatsapp"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Almuerzo 10 -->
+          <article class="menu-card" data-category="almuerzos">
+            <div class="card-image-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=700&q=80" 
+                alt="Salmón al Horno con Costra de Almendras y Romesco"
+                loading="lazy"
+              >
+              <span class="card-badge">Pescado del Día</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header-row">
+                <h3 class="card-title">Salmón con Salsa Romesco</h3>
+                <span class="card-price">$49.000</span>
+              </div>
+              <p class="card-description">
+                Filete de salmón fresco sellado al horno con costra crocante de almendras tostadas, sobre salsa romesco catalana artesanal y espárragos trigueros al grill.
+              </p>
+              <div class="card-footer-row">
+                <span class="card-meta"><i class="fa-solid fa-fish"></i> Romesco de almendra y ñora</span>
+                <button class="btn-card-order" onclick="hacerPedidoRapido('Salmón con Salsa Romesco')">
+                  Pedir <i class="fa-brands fa-whatsapp"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Almuerzo 11 -->
+          <article class="menu-card" data-category="almuerzos">
+            <div class="card-image-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80" 
+                alt="Rabo de Toro Estofado al Vino Tinto de Rioja"
+                loading="lazy"
+              >
+              <span class="card-badge badge-signature">Cocina Lenta (6 Horas)</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header-row">
+                <h3 class="card-title">Rabo de Toro al Vino de Rioja</h3>
+                <span class="card-price">$47.000</span>
+              </div>
+              <p class="card-description">
+                Guisado durante 6 horas a fuego lento en vino tinto de Rioja, verduras caramelizadas y especias. Carne tan tierna que se desprende sola del hueso, con puré rústico.
+              </p>
+              <div class="card-footer-row">
+                <span class="card-meta"><i class="fa-solid fa-clock"></i> Estofado 6 horas</span>
+                <button class="btn-card-order" onclick="hacerPedidoRapido('Rabo de Toro al Vino de Rioja')">
+                  Pedir <i class="fa-brands fa-whatsapp"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Almuerzo 12 -->
+          <article class="menu-card" data-category="almuerzos">
+            <div class="card-image-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=700&q=80" 
+                alt="Cachopo Asturiano Tradicional relleno de jamón y queso"
+                loading="lazy"
+              >
+              <span class="card-badge">Gigante de Asturias</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header-row">
+                <h3 class="card-title">Cachopo Asturiano Tradicional</h3>
+                <span class="card-price">$52.000</span>
+              </div>
+              <p class="card-description">
+                Dos filetes tiernos de ternera rellenos de abundante jamón curado y queso semicurado manchego fundente, empanados con crujiente especial y papas fritas.
+              </p>
+              <div class="card-footer-row">
+                <span class="card-meta"><i class="fa-solid fa-utensils"></i> Porción generosa</span>
+                <button class="btn-card-order" onclick="hacerPedidoRapido('Cachopo Asturiano Tradicional')">
+                  Pedir <i class="fa-brands fa-whatsapp"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Almuerzo 13 -->
+          <article class="menu-card" data-category="almuerzos">
+            <div class="card-image-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=700&q=80" 
+                alt="Parrillada de Mariscos del Mediterráneo a la plancha"
+                loading="lazy"
+              >
+              <span class="card-badge badge-signature">Para Compartir</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header-row">
+                <h3 class="card-title">Parrillada de Mariscos Puerto</h3>
+                <span class="card-price">$68.000</span>
+              </div>
+              <p class="card-description">
+                Festín marinero a la plancha de sal marina: langostinos jumbo, calamares enteros, mejillones abiertos al vapor, filete de pescado blanco y limón asado.
+              </p>
+              <div class="card-footer-row">
+                <span class="card-meta"><i class="fa-solid fa-users"></i> Ideal 2 personas</span>
+                <button class="btn-card-order" onclick="hacerPedidoRapido('Parrillada de Mariscos Puerto')">
+                  Pedir <i class="fa-brands fa-whatsapp"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Almuerzo 14 -->
+          <article class="menu-card" data-category="almuerzos">
+            <div class="card-image-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1551248429-40975aa4de74?auto=format&fit=crop&w=700&q=80" 
+                alt="Arroz Meloso con Langostinos y Mariscos en cazuela"
+                loading="lazy"
+              >
+              <span class="card-badge">Caldoso & Meloso</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header-row">
+                <h3 class="card-title">Arroz Meloso con Langostinos</h3>
+                <span class="card-price">$56.000</span>
+              </div>
+              <p class="card-description">
+                Arroz de grano corto servido en cazuela de hierro con caldo espeso y perfumado de azafrán, colas de langostino, calamares y toque de pimientos morrones.
+              </p>
+              <div class="card-footer-row">
+                <span class="card-meta"><i class="fa-solid fa-spoon"></i> Textura melosa</span>
+                <button class="btn-card-order" onclick="hacerPedidoRapido('Arroz Meloso con Langostinos')">
+                  Pedir <i class="fa-brands fa-whatsapp"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Almuerzo 15 -->
+          <article class="menu-card" data-category="almuerzos">
+            <div class="card-image-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=700&q=80" 
+                alt="Canelones Tradicionales de Carne Gratinados con Queso Manchego"
+                loading="lazy"
+              >
+              <span class="card-badge">Fiesta Catalana</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header-row">
+                <h3 class="card-title">Canelones Gratinados al Manchego</h3>
+                <span class="card-price">$39.000</span>
+              </div>
+              <p class="card-description">
+                Pasta artesanal rellena de guiso tradicional de tres carnes rostizadas, bañada en bechamel suave con nuez moscada y gratinada con abundante queso manchego.
+              </p>
+              <div class="card-footer-row">
+                <span class="card-meta"><i class="fa-solid fa-fire"></i> Gratinado al horno</span>
+                <button class="btn-card-order" onclick="hacerPedidoRapido('Canelones Gratinados al Manchego')">
+                  Pedir <i class="fa-brands fa-whatsapp"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+
+          <!-- ==============================================
+               POSTRES (8 OPCIONES)
+               ============================================== -->
+
+          <!-- Postre 1 -->
+          <article class="menu-card" data-category="postres">
+            <div class="card-image-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1624353365286-3f8d62daad51?auto=format&fit=crop&w=700&q=80" 
+                alt="Churros Artesanales con Chocolate a la Taza espeso"
+                loading="lazy"
+              >
+              <span class="card-badge badge-gold">El Más Pedido</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header-row">
+                <h3 class="card-title">Churros con Chocolate Puro</h3>
+                <span class="card-price">$16.000</span>
+              </div>
+              <p class="card-description">
+                Ración de churros dorados y crujientes espolvoreados con azúcar y canela, acompañados de una taza humeante de chocolate espeso 70% cacao puro.
+              </p>
+              <div class="card-footer-row">
+                <span class="card-meta"><i class="fa-solid fa-mug-hot"></i> Chocolate 70% cacao</span>
+                <button class="btn-card-order" onclick="hacerPedidoRapido('Churros con Chocolate Puro')">
+                  Pedir <i class="fa-brands fa-whatsapp"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Postre 2 -->
+          <article class="menu-card" data-category="postres">
+            <div class="card-image-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=700&q=80" 
+                alt="Tarta de Queso Vasca La Viña con centro fluido"
+                loading="lazy"
+              >
+              <span class="card-badge badge-signature">Famosa de San Sebastián</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header-row">
+                <h3 class="card-title">Tarta de Queso Vasca (La Viña)</h3>
+                <span class="card-price">$18.000</span>
+              </div>
+              <p class="card-description">
+                La auténtica tarta donostiarra: superficie tostada y caramelizada al horno con un interior sumamente cremoso y centro casi líquido que se derrite en boca.
+              </p>
+              <div class="card-footer-row">
+                <span class="card-meta"><i class="fa-solid fa-heart"></i> Centro fundente</span>
+                <button class="btn-card-order" onclick="hacerPedidoRapido('Tarta de Queso Vasca La Viña')">
+                  Pedir <i class="fa-brands fa-whatsapp"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Postre 3 -->
+          <article class="menu-card" data-category="postres">
+            <div class="card-image-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1587314168485-3236d6710814?auto=format&fit=crop&w=700&q=80" 
+                alt="Crema Catalana Caramelizada al instante con azúcar quemado"
+                loading="lazy"
+              >
+              <span class="card-badge">Clásico Quemado</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header-row">
+                <h3 class="card-title">Crema Catalana Quemada</h3>
+                <span class="card-price">$15.000</span>
+              </div>
+              <p class="card-description">
+                Crema suave aromatizada con cáscara de naranja, limón y canela en rama, coronada con una costra de azúcar crujiente quemada con soplete justo en tu mesa.
+              </p>
+              <div class="card-footer-row">
+                <span class="card-meta"><i class="fa-solid fa-wand-magic-sparkles"></i> Costra crujiente</span>
+                <button class="btn-card-order" onclick="hacerPedidoRapido('Crema Catalana Quemada')">
+                  Pedir <i class="fa-brands fa-whatsapp"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Postre 4 -->
+          <article class="menu-card" data-category="postres">
+            <div class="card-image-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=80" 
+                alt="Tarta de Santiago tradicional con harina de almendras"
+                loading="lazy"
+              >
+              <span class="card-badge">Sello de Galicia</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header-row">
+                <h3 class="card-title">Tarta de Santiago Artesanal</h3>
+                <span class="card-price">$16.500</span>
+              </div>
+              <p class="card-description">
+                Pastel centenario 100% libre de gluten elaborado únicamente con almendras molidas seleccionadas, huevos y ralladura de limón, con la cruz en azúcar glas.
+              </p>
+              <div class="card-footer-row">
+                <span class="card-meta"><i class="fa-solid fa-seedling"></i> 100% Almendra</span>
+                <button class="btn-card-order" onclick="hacerPedidoRapido('Tarta de Santiago Artesanal')">
+                  Pedir <i class="fa-brands fa-whatsapp"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Postre 5 -->
+          <article class="menu-card" data-category="postres">
+            <div class="card-image-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1506084868230-bb9d95c24759?auto=format&fit=crop&w=700&q=80" 
+                alt="Torrijas Caramelizadas con Helado de Leche Merengada"
+                loading="lazy"
+              >
+              <span class="card-badge badge-gold">Tradición de Cuaresma</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header-row">
+                <h3 class="card-title">Torrija Caramelizada con Helado</h3>
+                <span class="card-price">$17.500</span>
+              </div>
+              <p class="card-description">
+                Pan brioche empapado en leche con canela y cítricos, dorado en sartén y caramelizado con azúcar moreno, servido con helado artesanal de leche merengada.
+              </p>
+              <div class="card-footer-row">
+                <span class="card-meta"><i class="fa-solid fa-ice-cream"></i> Con helado artesanal</span>
+                <button class="btn-card-order" onclick="hacerPedidoRapido('Torrija Caramelizada con Helado')">
+                  Pedir <i class="fa-brands fa-whatsapp"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Postre 6 -->
+          <article class="menu-card" data-category="postres">
+            <div class="card-image-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1528975604071-b4dc52a2d18c?auto=format&fit=crop&w=700&q=80" 
+                alt="Flan Casero de Huevo al Caramelo de Azahar"
+                loading="lazy"
+              >
+              <span class="card-badge">Receta Familiar</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header-row">
+                <h3 class="card-title">Flan al Caramelo de Azahar</h3>
+                <span class="card-price">$13.500</span>
+              </div>
+              <p class="card-description">
+                Flan denso, sedoso y elaborado con huevos frescos de campo, bañado en caramelo líquido perfumado con agua de azahar y copete de crema chantilly.
+              </p>
+              <div class="card-footer-row">
+                <span class="card-meta"><i class="fa-solid fa-spoon"></i> Sin huecos, pura seda</span>
+                <button class="btn-card-order" onclick="hacerPedidoRapido('Flan al Caramelo de Azahar')">
+                  Pedir <i class="fa-brands fa-whatsapp"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Postre 7 -->
+          <article class="menu-card" data-category="postres">
+            <div class="card-image-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=80" 
+                alt="Milhojas de Hojaldre Invertido con Crema Diplomática"
+                loading="lazy"
+              >
+              <span class="card-badge">Hojaldre Casero</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header-row">
+                <h3 class="card-title">Milhojas con Crema Diplomática</h3>
+                <span class="card-price">$16.000</span>
+              </div>
+              <p class="card-description">
+                Finas capas de hojaldre crujiente de mantequilla horneado a baja temperatura, intercaladas con crema diplomática de vainilla Bourbon y frutos rojos.
+              </p>
+              <div class="card-footer-row">
+                <span class="card-meta"><i class="fa-solid fa-layer-group"></i> Capas extra crocantes</span>
+                <button class="btn-card-order" onclick="hacerPedidoRapido('Milhojas con Crema Diplomática')">
+                  Pedir <i class="fa-brands fa-whatsapp"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Postre 8 -->
+          <article class="menu-card" data-category="postres">
+            <div class="card-image-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=700&q=80" 
+                alt="Tiramisú con Café de Especialidad Puerto Café"
+                loading="lazy"
+              >
+              <span class="card-badge badge-signature">Sello de Barista</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header-row">
+                <h3 class="card-title">Tiramisú Puerto Café</h3>
+                <span class="card-price">$17.000</span>
+              </div>
+              <p class="card-description">
+                Bizcochuelos savoiardi empapados en doble espresso de especialidad recién extraído, crema mascarpone aireada con vino dulce y cacao amargo espolvoreado.
+              </p>
+              <div class="card-footer-row">
+                <span class="card-meta"><i class="fa-solid fa-mug-hot"></i> Con espresso de la casa</span>
+                <button class="btn-card-order" onclick="hacerPedidoRapido('Tiramisú Puerto Café')">
+                  Pedir <i class="fa-brands fa-whatsapp"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+
+          <!-- ==============================================
+               BEBIDAS Y CAFÉS
+               ============================================== -->
+
+          <!-- Bebida 1 -->
+          <article class="menu-card" data-category="bebidas">
+            <div class="card-image-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=700&q=80" 
+                alt="Jarra de Sangría Mediterránea de la Casa"
+                loading="lazy"
+              >
+              <span class="card-badge badge-signature">Sello de la Casa</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header-row">
+                <h3 class="card-title">Jarra de Sangría Mediterránea (1L)</h3>
+                <span class="card-price">$45.000</span>
+              </div>
+              <p class="card-description">
+                Receta tradicional: vino tinto Garnacha joven, zumo de naranja natural, melocotones y manzanas maceradas en licor de naranja, canela y mucho hielo.
+              </p>
+              <div class="card-footer-row">
+                <span class="card-meta"><i class="fa-solid fa-wine-glass"></i> Jarra de 1 Litro</span>
+                <button class="btn-card-order" onclick="hacerPedidoRapido('Jarra de Sangría Mediterránea')">
+                  Pedir <i class="fa-brands fa-whatsapp"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Bebida 2 -->
+          <article class="menu-card" data-category="bebidas">
+            <div class="card-image-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=700&q=80" 
+                alt="Café Bombón Español servido en capas"
+                loading="lazy"
+              >
+              <span class="card-badge badge-gold">Café de Especialidad</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header-row">
+                <h3 class="card-title">Café Bombón Español</h3>
+                <span class="card-price">$9.500</span>
+              </div>
+              <p class="card-description">
+                Doble shot de espresso de especialidad extraído a presión sobre una generosa base de leche condensada artesanal, servido en vaso de cristal transparente.
+              </p>
+              <div class="card-footer-row">
+                <span class="card-meta"><i class="fa-solid fa-mug-hot"></i> Grano 100% Arábica</span>
+                <button class="btn-card-order" onclick="hacerPedidoRapido('Café Bombón Español')">
+                  Pedir <i class="fa-brands fa-whatsapp"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Bebida 3 -->
+          <article class="menu-card" data-category="bebidas">
+            <div class="card-image-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=700&q=80" 
+                alt="Tinto de Verano con Limón y Hielo"
+                loading="lazy"
+              >
+              <span class="card-badge">Refrescante para el Calor</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header-row">
+                <h3 class="card-title">Tinto de Verano Español</h3>
+                <span class="card-price">$16.000</span>
+              </div>
+              <p class="card-description">
+                La bebida más refrescante del verano ibérico, ideal para el clima de Barrancabermeja: vino tinto español con gaseosa cítrica de limón y rodajas frescas.
+              </p>
+              <div class="card-footer-row">
+                <span class="card-meta"><i class="fa-solid fa-lemon"></i> Muy refrescante</span>
+                <button class="btn-card-order" onclick="hacerPedidoRapido('Tinto de Verano Español')">
+                  Pedir <i class="fa-brands fa-whatsapp"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Bebida 4 -->
+          <article class="menu-card" data-category="bebidas">
+            <div class="card-image-wrap">
+              <img 
+                src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=80" 
+                alt="Filtrado Chemex de Café de Especialidad"
+                loading="lazy"
+              >
+              <span class="card-badge">Origen Santandereano</span>
+            </div>
+            <div class="card-body">
+              <div class="card-header-row">
+                <h3 class="card-title">Filtrado Chemex / V60 (2 Tazas)</h3>
+                <span class="card-price">$14.000</span>
+              </div>
+              <p class="card-description">
+                Café de altura cultivado en Santander con notas a chocolate, caramelo y cítricos, preparado pacientemente en método artesanal de goteo.
+              </p>
+              <div class="card-footer-row">
+                <span class="card-meta"><i class="fa-solid fa-award"></i> Tueste propio</span>
+                <button class="btn-card-order" onclick="hacerPedidoRapido('Filtrado Chemex de Especialidad')">
+                  Pedir <i class="fa-brands fa-whatsapp"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Banner de llamada para eventos y cotizaciones en Barrancabermeja -->
+        <div class="menu-callout reveal-fade">
+          <div class="callout-icon">
+            <i class="fa-solid fa-champagne-glasses"></i>
+          </div>
+          <div class="callout-text">
+            <h3>¿Eventos Especiales en Barrancabermeja?</h3>
+            <p>Preparamos paellas en vivo para tus celebraciones familiares o corporativas y coffee breaks de especialidad.</p>
+          </div>
+          <a href="https://wa.me/573242598764?text=Hola%20Puerto%20Caf%C3%A9%20Barrancabermeja,%20quisiera%20cotizar%20un%20men%C3%BA%20para%20un%20evento%20especial" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            <i class="fa-brands fa-whatsapp"></i> Cotizar al 324 259 8764
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ==============================================
+         SECCIÓN LA EXPERIENCIA PUERTO CAFÉ
+         ============================================== -->
+    <section class="section experience-section" id="experiencia">
+      <div class="container">
+        <div class="experience-card-banner">
+          <div class="banner-content reveal-fade">
+            <span class="section-tag-light">La Sobremesa en el Puerto</span>
+            <h2 class="banner-title">La Costumbre de Disfrutar sin Prisas</h2>
+            <p class="banner-desc">
+              En Barrancabermeja, <strong>Puerto Café</strong> es el punto de encuentro perfecto para conversar, compartir unas buenas tapas con una copa de sangría y prolongar la sobremesa con un café de altura.
+            </p>
+            <div class="banner-highlights">
+              <div class="highlight-box">
+                <i class="fa-solid fa-music"></i>
+                <span>Ambiente Español Acogedor</span>
+              </div>
+              <div class="highlight-box">
+                <i class="fa-solid fa-sun"></i>
+                <span>Terraza & Aire Acondicionado</span>
+              </div>
+              <div class="highlight-box">
+                <i class="fa-solid fa-phone"></i>
+                <span>Reservas al 324 259 8764</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==============================================
+         SECCIÓN RESERVAS Y FORMULARIO DIRECTO
+         ============================================== -->
+    <section class="section reservation-section" id="reserva">
+      <div class="container">
+        <div class="reservation-wrapper">
+          
+          <!-- Información previa a la reserva -->
+          <div class="reservation-info reveal-left">
+            <span class="section-tag">Asegura Tu Lugar</span>
+            <h2 class="section-title">Reserva Tu Mesa en Puerto Café</h2>
+            <p class="description-text">
+              Estamos ubicados en Barrancabermeja. Para grupos grandes, celebraciones de cumpleaños o paellas especiales, recomendamos reservar con anticipación vía WhatsApp.
+            </p>
+
+            <div class="reservation-perks">
+              <div class="perk-item">
+                <div class="perk-icon"><i class="fa-solid fa-circle-check"></i></div>
+                <div>
+                  <strong>Confirmación Inmediata</strong>
+                  <p>Te respondemos al instante por WhatsApp al <strong>324 259 8764</strong> para coordinar tu mesa.</p>
+                </div>
+              </div>
+              <div class="perk-item">
+                <div class="perk-icon"><i class="fa-solid fa-cake-candles"></i></div>
+                <div>
+                  <strong>Cumpleaños y Aniversarios</strong>
+                  <p>Avísanos en el formulario y te prepararemos un detalle especial para tu festejo.</p>
+                </div>
+              </div>
+              <div class="perk-item">
+                <div class="perk-icon"><i class="fa-brands fa-whatsapp"></i></div>
+                <div>
+                  <strong>WhatsApp & Llamadas Directas</strong>
+                  <p>Escríbenos directamente al <a href="https://wa.me/573242598764" target="_blank" rel="noopener noreferrer" class="accent-link">+57 324 259 8764</a></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Formulario Interactivo de Reserva -->
+          <div class="reservation-form-card reveal-right">
+            <div class="form-header">
+              <h3 class="form-title">Formulario de Reserva</h3>
+              <p class="form-subtitle">Tus datos se enviarán listos a nuestro WhatsApp oficial</p>
+            </div>
+
+            <form id="reservationForm" class="booking-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="resNombre"><i class="fa-regular fa-user"></i> Nombre Completo *</label>
+                  <input type="text" id="resNombre" name="nombre" class="form-control" placeholder="Ej. Carlos Martínez" required>
+                  <span class="form-error" id="errorNombre">Por favor ingresa tu nombre</span>
+                </div>
+                <div class="form-group">
+                  <label for="resTelefono"><i class="fa-brands fa-whatsapp"></i> Teléfono / WhatsApp *</label>
+                  <input type="tel" id="resTelefono" name="telefono" class="form-control" placeholder="Ej. 324 259 8764" required>
+                  <span class="form-error" id="errorTelefono">Ingresa un número de contacto válido</span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="resFecha"><i class="fa-regular fa-calendar"></i> Fecha Deseada *</label>
+                  <input type="date" id="resFecha" name="fecha" class="form-control" required>
+                  <span class="form-error" id="errorFecha">Selecciona una fecha válida</span>
+                </div>
+                <div class="form-group">
+                  <label for="resHora"><i class="fa-regular fa-clock"></i> Hora *</label>
+                  <select id="resHora" name="hora" class="form-control" required>
+                    <option value="" disabled selected>Selecciona un horario</option>
+                    <option value="08:00">08:00 AM (Desayuno)</option>
+                    <option value="09:30">09:30 AM (Desayuno & Café)</option>
+                    <option value="12:00">12:00 PM (Almuerzo / Paella)</option>
+                    <option value="13:30">01:30 PM (Almuerzo)</option>
+                    <option value="15:00">03:00 PM (Sobremesa & Postres)</option>
+                    <option value="18:30">06:30 PM (Cena / Tapeo)</option>
+                    <option value="20:00">08:00 PM (Cena)</option>
+                    <option value="21:00">09:00 PM (Cena)</option>
+                  </select>
+                  <span class="form-error" id="errorHora">Selecciona una hora</span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="resPersonas"><i class="fa-solid fa-users"></i> Número de Personas *</label>
+                  <select id="resPersonas" name="personas" class="form-control" required>
+                    <option value="1">1 Persona</option>
+                    <option value="2" selected>2 Personas (Mesa estándar)</option>
+                    <option value="3">3 Personas</option>
+                    <option value="4">4 Personas</option>
+                    <option value="5">5 a 6 Personas</option>
+                    <option value="mas">Más de 6 (Grupo Grande)</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="resZona"><i class="fa-solid fa-chair"></i> Preferencia de Espacio</label>
+                  <select id="resZona" name="zona" class="form-control">
+                    <option value="Salon con Aire Acondicionado">Salón Clásico (Climatizado)</option>
+                    <option value="Terraza al Aire Libre">Terraza Exterior</option>
+                    <option value="Barra de Cafe y Tapas">Barra de Café & Tapas</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="resNotas"><i class="fa-regular fa-message"></i> Solicitudes o Alergias (Opcional)</label>
+                <textarea id="resNotas" name="notas" class="form-control form-textarea" rows="2" placeholder="Ej. Celebración de cumpleaños, paella encargada, intolerancia al gluten..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block btn-submit">
+                <i class="fa-brands fa-whatsapp"></i> Enviar Reserva a WhatsApp (324 259 8764)
+              </button>
+              <p class="form-disclaimer">
+                <i class="fa-solid fa-lock"></i> Se abrirá WhatsApp con todos los datos organizados para confirmar tu reserva.
+              </p>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==============================================
+         SECCIÓN UBICACIÓN Y CONTACTO EN BARRANCABERMEJA
+         ============================================== -->
+    <section class="section contact-section" id="contacto">
+      <div class="container">
+        
+        <div class="section-header text-center reveal-fade">
+          <span class="section-tag">Visítanos en Barrancabermeja</span>
+          <h2 class="section-title">Ubicación & Contacto</h2>
+          <p class="section-subtitle">
+            Ven a disfrutar de la auténtica comida española y café de especialidad en Barrancabermeja, Santander.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          
+          <!-- Tarjetas de Información -->
+          <div class="contact-cards-column reveal-left">
+            
+            <!-- Dirección & Google Maps -->
+            <div class="contact-info-card">
+              <div class="card-icon-box"><i class="fa-solid fa-location-dot"></i></div>
+              <div class="card-details">
+                <h4>Ubicación en Barrancabermeja</h4>
+                <p><strong>Barrancabermeja, Santander, Colombia</strong> &bull; Espacio acogedor con ambiente familiar, terraza y salón climatizado.</p>
+                <!-- Botón directo al enlace especificado por el usuario -->
+                <a 
+                  href="https://maps.app.goo.gl/dtyXmFn7TxKbxXW68" 
+                  target="_blank" 
+                  rel="noopener noreferrer" 
+                  class="btn btn-outline-primary btn-sm mt-2"
+                >
+                  <i class="fa-solid fa-diamond-turn-right"></i> Abrir en Google Maps
+                </a>
+              </div>
+            </div>
+
+            <!-- Horarios de Atención -->
+            <div class="contact-info-card">
+              <div class="card-icon-box"><i class="fa-regular fa-clock"></i></div>
+              <div class="card-details">
+                <h4>Horarios de Atención</h4>
+                <ul class="schedule-list">
+                  <li>
+                    <span>Lunes a Jueves:</span>
+                    <strong>07:30 AM – 10:30 PM</strong>
+                  </li>
+                  <li>
+                    <span>Viernes y Sábados:</span>
+                    <strong>07:30 AM – 11:30 PM</strong>
+                  </li>
+                  <li>
+                    <span>Domingos & Festivos:</span>
+                    <strong>08:00 AM – 08:30 PM</strong>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Contacto Telefónico y WhatsApp -->
+            <div class="contact-info-card">
+              <div class="card-icon-box"><i class="fa-brands fa-whatsapp"></i></div>
+              <div class="card-details">
+                <h4>Atención Directa</h4>
+                <p>
+                  <strong>WhatsApp & Pedidos:</strong> <a href="https://wa.me/573242598764" target="_blank" rel="noopener noreferrer" class="accent-link">+57 324 259 8764</a><br>
+                  <strong>Teléfono:</strong> <a href="tel:+573242598764">324 259 8764</a><br>
+                  <strong>Ciudad:</strong> Barrancabermeja, Santander
+                </p>
+                <a 
+                  href="https://wa.me/573242598764?text=Hola%20Puerto%20Caf%C3%A9%20Barrancabermeja,%20quisiera%20m%C3%A1s%20informaci%C3%B3n" 
+                  target="_blank" 
+                  rel="noopener noreferrer" 
+                  class="btn btn-primary btn-sm mt-2"
+                >
+                  <i class="fa-brands fa-whatsapp"></i> Chatear por WhatsApp
+                </a>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Mapa Interactivo / Marco Visual -->
+          <div class="map-column reveal-right">
+            <div class="map-card-wrapper">
+              <div class="map-header-bar">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+                <span class="map-title-label">Puerto Café en Barrancabermeja</span>
+              </div>
+              
+              <!-- Iframe interactivo centrado con pin elegante -->
+              <div class="map-iframe-container">
+                <iframe 
+                  title="Ubicación de Puerto Café en Google Maps"
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d125322.44173114971!2d-74.8514578!3d11.0041072!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8ef42d44d12ae605%3A0x2633075c1286c47!2sPuerto%20Caf%C3%A9!5e0!3m2!1ses!2sco!4v1710000000000!5m2!1ses!2sco" 
+                  width="100%" 
+                  height="100%" 
+                  style="border:0;" 
+                  allowfullscreen="" 
+                  loading="lazy" 
+                  referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+              </div>
+
+              <!-- Barra inferior del mapa -->
+              <div class="map-cta-strip">
+                <div class="strip-text">
+                  <i class="fa-solid fa-location-crosshairs"></i> Barrancabermeja &bull; Fácil acceso & parqueo
+                </div>
+                <a 
+                  href="https://maps.app.goo.gl/dtyXmFn7TxKbxXW68" 
+                  target="_blank" 
+                  rel="noopener noreferrer" 
+                  class="btn btn-primary btn-sm"
+                >
+                  Cómo Llegar <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==============================================
+       PIE DE PÁGINA (FOOTER)
+       ============================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top-grid">
+        
+        <!-- Columna 1: Marca y descripción -->
+        <div class="footer-col brand-col">
+          <div class="footer-logo">
+            <span class="footer-logo-title">Puerto Café</span>
+            <span class="footer-logo-subtitle">Barrancabermeja &bull; Restaurante Español</span>
+          </div>
+          <p class="footer-about-text">
+            Auténtica gastronomía española y café de especialidad en Barrancabermeja. Disfruta de 10 opciones de desayunos, 15 almuerzos y paellas, y 8 postres caseros.
+          </p>
+          <div class="footer-social-links">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Síguenos en Instagram" class="social-icon">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Síguenos en Facebook" class="social-icon">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+            <a href="https://wa.me/573242598764" target="_blank" rel="noopener noreferrer" aria-label="Escríbenos a WhatsApp" class="social-icon">
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Columna 2: Enlaces Rápidos -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Navegación</h4>
+          <ul class="footer-links">
+            <li><a href="#hero"><i class="fa-solid fa-angle-right"></i> Inicio</a></li>
+            <li><a href="#nosotros"><i class="fa-solid fa-angle-right"></i> Nuestra Historia</a></li>
+            <li><a href="#menu"><i class="fa-solid fa-angle-right"></i> Carta Completa</a></li>
+            <li><a href="#experiencia"><i class="fa-solid fa-angle-right"></i> La Experiencia</a></li>
+            <li><a href="#reserva"><i class="fa-solid fa-angle-right"></i> Reservar Mesa</a></li>
+            <li><a href="#contacto"><i class="fa-solid fa-angle-right"></i> Ubicación</a></li>
+          </ul>
+        </div>
+
+        <!-- Columna 3: Especialidades de la Carta -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Especialidades</h4>
+          <ul class="footer-links">
+            <li><a href="#menu"><i class="fa-solid fa-utensils"></i> Paella Valenciana & Marinera</a></li>
+            <li><a href="#menu"><i class="fa-solid fa-utensils"></i> Pulpo a la Gallega</a></li>
+            <li><a href="#menu"><i class="fa-solid fa-utensils"></i> Tostada Ibérica & Huevos Rotos</a></li>
+            <li><a href="#menu"><i class="fa-solid fa-utensils"></i> Tarta de Queso Vasca La Viña</a></li>
+            <li><a href="#menu"><i class="fa-solid fa-utensils"></i> Churros con Chocolate Puro</a></li>
+          </ul>
+        </div>
+
+        <!-- Columna 4: Ubicación y Contacto Directo -->
+        <div class="footer-col">
+          <h4 class="footer-heading">En Barrancabermeja</h4>
+          <p class="footer-info-line">
+            <i class="fa-brands fa-whatsapp"></i> WhatsApp: +57 324 259 8764
+          </p>
+          <p class="footer-info-line">
+            <i class="fa-solid fa-location-dot"></i> Barrancabermeja, Santander
+          </p>
+          <a 
+            href="https://maps.app.goo.gl/dtyXmFn7TxKbxXW68" 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            class="footer-map-badge"
+          >
+            <i class="fa-solid fa-map-location-dot"></i>
+            <span>Ver Mapa en Google Maps</span>
+          </a>
+        </div>
+
+      </div>
+
+      <!-- Barra Inferior de Copyright -->
+      <div class="footer-bottom-bar">
+        <p class="copyright-text">
+          &copy; <span id="currentYear">2026</span> <strong>Puerto Café</strong> &bull; Barrancabermeja, Colombia. Todos los derechos reservados.
+        </p>
+        <p class="designer-text">
+          Gastronomía Española &bull; Café de Especialidad
+        </p>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ==============================================
+       BOTÓN FLOTANTE DE RESERVAS POR WHATSAPP (324 259 8764)
+       ============================================== -->
+  <aside class="floating-whatsapp-widget" id="whatsappWidget">
+    <a 
+      href="https://wa.me/573242598764?text=Hola%20Puerto%20Caf%C3%A9%20Barrancabermeja,%20quisiera%20hacer%20una%20reserva%20o%20consultar%20la%20carta" 
+      target="_blank" 
+      rel="noopener noreferrer" 
+      class="whatsapp-float-btn" 
+      aria-label="Contactar y Reservar por WhatsApp al 3242598764"
+    >
+      <span class="whatsapp-tooltip">¡Escríbenos al 324 259 8764!</span>
+      <i class="fa-brands fa-whatsapp"></i>
+      <span class="whatsapp-ping"></span>
+    </a>
+  </aside>
+
+  <!-- Botón Flotante para Volver Arriba -->
+  <button class="back-to-top-btn" id="backToTopBtn" aria-label="Volver arriba">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Notificación Toast Dinámica para Acciones -->
+  <div class="toast-notification" id="toastNotification" role="alert" aria-live="polite">
+    <div class="toast-icon"><i class="fa-solid fa-circle-check"></i></div>
+    <div class="toast-content">
+      <h5 class="toast-title" id="toastTitle">¡Acción realizada!</h5>
+      <p class="toast-message" id="toastMessage">Tu solicitud ha sido procesada con éxito.</p>
+    </div>
+    <button class="toast-close" id="toastCloseBtn" aria-label="Cerrar notificación">&times;</button>
+  </div>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
